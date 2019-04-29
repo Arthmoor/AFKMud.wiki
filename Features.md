@@ -9,7 +9,7 @@ Features for AFKMud
 * Multiport support, including channels between ports.
 * Easier to maintain KEY based area files.
 * Percentage based room, mob, and object resets.
-* Non-Blocking DNS lookup sysem.
+* Non-Blocking DNS lookup system.
 * Portable SHA-256 password encryption for pfiles.
 * Base MySQL support built in.
 * Integrated IMC2 Freedom Client.
@@ -18,10 +18,10 @@ Features for AFKMud
 * Advanced Mudprog capabilities.
 * Enhanced immortal host protection for immortal logins.
 * Configurable automatic name generation for generic mobs.
-* Configirable automatic stat generation for mobs, based on level.
+* Configurable automatic stat generation for mobs, based on level.
 * Configurable automatic experience value generation for mobs, based on level.
 * Configurable random treasure generation upon killing mobs, based on areas.
-* Diablo 2 style runed weapon customizations based on runes made by your builders.
+* Diablo 2 style runed weapon customization based on runes made by your builders.
 * Forge your own weapons and armor from ore samples, or have an NPC blacksmith do it for you.
 * Oasis OLC port for easy menu based OLC of mobs, objects, and rooms.
 * Interactive character generation in game instead of the usual mundane process.
@@ -36,7 +36,7 @@ Features for AFKMud
 * Revamped experience system for PCs.
 * Revamped skill learning - no more Smaug skill-powerlevelling.
 * Connectable objects that form new objects, or pieces of even more complex objects.
-* ANSI colored overland <a href="http://www.smaugmuds.org/index.php?a=page&p=5">wilderness system</a> with support for multiple continents.
+* ANSI colored overland <a href="https://smaugmuds.afkmods.com/index.php?a=page&p=5">wilderness system</a> with support for multiple continents.
 * ANSI colored in-zone mini-map that displays nearby surroundings.
 * OLC for the overland, including wide-area floodfilling of terrain.
 * Skyships for fast travel on the wilderness.
